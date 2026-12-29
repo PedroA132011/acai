@@ -5,7 +5,7 @@ import path from "node:path";
 
 export default defineConfig(({ command, isPreview }) => ({
   plugins: [react(), tailwindcss()],
-  base: command === "build" || isPreview ? "/flordeacai/" : "/",
+  base: command === "build" || isPreview ? "/acai/" : "/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
